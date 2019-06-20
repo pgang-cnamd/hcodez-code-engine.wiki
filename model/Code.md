@@ -56,8 +56,10 @@ code.toString(); // returns <aB12@examplename!mY-_PasScode1213>
 ## Create a JSON representation for a Code
 
 ```java
+// Create a new Code instance
 Code code = new Code();
 
+// Assign a few field values
 code.setIdentifier("aB12");
 code.setOwner("examplename");
 code.setPasscode("mY-_PasScode1213");
@@ -101,8 +103,10 @@ code.getName(); // returns null
 ## Get the CodeType for a given Code
 
 ```java
+// Create a new Code instance
 Code code = new Code();
 
+// Assign field values to see how the CodeType changes
 code.setIdentifier("aB12");
 code.getCodeType(); // returns CodeType.PRIVATE;
 
