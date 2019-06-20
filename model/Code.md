@@ -108,11 +108,11 @@ Code code = new Code();
 
 // Assign field values to see how the CodeType changes
 code.setIdentifier("aB12");
-code.getCodeType(); // returns CodeType.PRIVATE;
+code.getCodeType(); // returns CodeType.PRIVATE
 
 code.setOwner("examplename");
-code.getCodeType(); // returns CodeType.PUBLIC_NO_PASSCODE;
+code.getCodeType(); // returns CodeType.PUBLIC_NO_PASSCODE
 
 code.setPasscode("mY-_PasScode1213");
-code.getCodeType(); // returns CodeType.PUBLIC_WITH_PASSCODE;
+code.getCodeType(); // returns CodeType.PUBLIC_WITH_PASSCODE
 ```
