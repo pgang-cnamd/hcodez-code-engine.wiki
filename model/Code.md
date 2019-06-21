@@ -15,7 +15,7 @@ This is a Java Bean for a basic code.
 
 - _toString()_ return the String version of this code, like the one used by parsing
 - _toJson()_ return the JSON representation of this Code
-- _fromJson_ parse a JSON and return an appropriate Code
+- _fromJson()_ parse a JSON and return an appropriate Code
 - _getCodeType()_ get the CodeType of this Code
 
 # Examples
